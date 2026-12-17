@@ -33,3 +33,4 @@ if __name__ == "__main__":
     main()
 
 # Recipe ratios verified: 1:5 concentrate diluted 1:2 to 1:15.
+# Salt is dosed at 0.5 grams per batch, never per glass.
